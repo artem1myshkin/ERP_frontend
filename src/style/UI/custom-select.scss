@@ -1,0 +1,115 @@
+@import "../vars";
+
+.cselect {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  user-select: none;
+
+  &__control {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 4px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  &__value {
+    flex: 1;
+    font-size: 0.85vw;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  &__clear {
+    font-size: 14px;
+    color: $gray_color;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+    &:hover { color: #555; }
+  }
+
+  &__arrow {
+    font-size: 10px;
+    color: $gray_color;
+    line-height: 1;
+  }
+
+  &__dropdown {
+    background: #fff;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    max-height: 240px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__search {
+    width: 100%;
+    padding: 6px 8px;
+    border: none;
+    border-bottom: 1px solid #eee;
+    outline: none;
+    font-size: 13px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    flex: 1;
+  }
+
+  &__option {
+    padding: 7px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    &:hover {
+      background-color: $gentle_color;
+    }
+
+    &--selected {
+      background-color: rgba(0, 132, 140, 0.1);
+      color: $main_color;
+      font-weight: 500;
+    }
+
+    &--create {
+      color: $main_color;
+      font-style: italic;
+    }
+  }
+
+  &__no-options {
+    padding: 7px 10px;
+    font-size: 13px;
+    color: $gray_color;
+    font-style: italic;
+  }
+}

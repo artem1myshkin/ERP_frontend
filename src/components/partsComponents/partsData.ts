@@ -1,0 +1,20 @@
+export interface PartsType {
+    car_id: number | null,
+    cost_client: number | null,
+    id: number | null,
+    in_f: string | null,
+    in_p: string | null,
+    name: string | null,
+    p_date: string | null,
+    price: number | null,
+    user_login: string | null,
+    version: number | null,
+    car_name: string | null,
+    full_name: string | null,
+    count: number | null,
+    is_deleted: number | null,
+    // Поля для оптимистичного обновления (только на клиенте, не отправляются на сервер)
+    _tempId?: string,
+    _optimistic?: boolean,
+    _error?: boolean,
+}

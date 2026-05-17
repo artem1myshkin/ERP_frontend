@@ -1,0 +1,27 @@
+
+.debts-and-insurances__short__value{
+  width: 350px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  height: 30px;
+  transition: all 0.2s;
+}
+
+.debts-and-insurances__short__values{
+  width: 350px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  height: 40px;
+  transition: all 0.2s;
+}
+
+
+
+.debts-and-insurances__short__columns::after{
+  width: 1920px;
+  bottom: -8px;
+  left: -25px;
+  height: 4px;
+}

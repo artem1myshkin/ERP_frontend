@@ -1,0 +1,50 @@
+@import "../vars";
+
+
+.parts__addparts{
+  background-color: $gentle_color;
+  padding-top: 20px;
+  &-inner{
+    display: flex;
+    padding-bottom: 10px;
+  }
+
+  &-name{
+    margin-right: 120px;
+    font-size: 32px;
+  }
+
+  &-adding{
+    display: flex;
+    &__link{
+      margin-right: 25px;
+      margin-left: 25px;
+      transform: translateY(-5px);
+    }
+    &__text-selected{
+      margin-bottom: 10px;
+      border-bottom: 2px solid $main_color;
+    }
+    @media (hover: hover) {
+      .parts__addparts-adding__img {
+        transition: all 0.3s linear;
+        &:hover {
+          filter: brightness(0.9);
+        }
+      }
+    }
+    @media (hover: hover) {
+      .parts__addparts-adding__text {
+        transition: all 0.3s linear;
+        &:hover {
+          color: darkblue;
+          filter: brightness(0.9);
+        }
+      }
+    }
+  }
+}
+
+.parts__addparts-adding__text__activeName{
+  border-bottom: 2px solid $main_color;
+}

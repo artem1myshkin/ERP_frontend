@@ -1,0 +1,53 @@
+@import "../../vars";
+
+.change-cash-register{
+  background: $gentle_color;
+
+  &__inner{
+    display: flex;
+    text-align: center;
+    padding-bottom: 30px;
+  }
+
+  &__name{
+    display: flex;
+    margin-right: 90px;
+  }
+
+  &__general{
+    margin-right: 30px;
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  &__daily{
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+
+  }
+
+  &__select-date{
+    display: flex;
+  }
+
+  &__link{
+    margin-right: 15px;
+    transform: translateY(-5px);
+  }
+
+  &__text{
+    font-size: 24px;
+  }
+
+  &__line{
+    background: rgba(0, 132, 140, 0.6);
+    max-width: 1200px;
+  }
+
+}
+
+.active-name{
+  border-bottom: 2px solid $main_color;
+}

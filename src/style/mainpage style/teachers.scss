@@ -1,0 +1,28 @@
+@import "../vars";
+
+.main-page__teachers{
+  margin-bottom: 140px;
+
+  &-title{
+    margin-bottom: 150px;
+  }
+
+  &-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  &-card{
+    text-align: center;
+
+    &__title{
+      font-size: 24px;
+    }
+
+    &__text{
+      font-size: 20px;
+      a{
+        color: $main_color;
+      }
+    }
+  }
+}

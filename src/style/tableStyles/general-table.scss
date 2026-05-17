@@ -1,0 +1,121 @@
+@import "../vars";
+
+.general-table {
+  margin-top: 0px;
+  background-color: $gentle_color;
+  padding-bottom: 30px;
+
+  &__title {
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    padding-left: 30px;
+  }
+
+  &__button {
+    display: block;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    padding: 12px 30px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    &:hover {
+      background-color: darkblue;
+    }
+  }
+
+  &__column-name {
+    border-right: 1px dotted $main_color;
+    border-bottom: 1px dotted $main_color;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    padding: 0 60px 20px;
+  }
+
+  &__column-value {
+    border-right: 1px dotted $main_color;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 0 50px;
+
+    input {
+      text-align: center;
+      font-size: 18px;
+      background-color: $gentle_color;
+      white-space: normal;
+      border: none;
+      width: auto;
+      height: 60px;
+      box-sizing: border-box;
+      margin: 0;
+    }
+  }
+}
+
+.general-table_2 {
+  margin-top: 100px;
+  background-color: $gentle_color;
+  padding-bottom: 30px;
+
+  &__title {
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    padding-left: 30px;
+  }
+
+  &__button {
+    display: block;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    padding: 12px 30px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    &:hover {
+      background-color: darkblue;
+    }
+  }
+
+  &__column-name {
+    border-right: 1px dotted $main_color;
+    border-bottom: 1px dotted $main_color;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    padding: 0 60px 20px;
+  }
+
+  &__column-value {
+    border-right: 1px dotted $main_color;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    padding: 0 50px;
+
+    input {
+      text-align: center;
+      font-size: 18px;
+      background-color: $gentle_color;
+      white-space: normal;
+      border: none;
+      width: auto;
+      height: 60px;
+      box-sizing: border-box;
+      margin: 0;
+    }
+  }
+}

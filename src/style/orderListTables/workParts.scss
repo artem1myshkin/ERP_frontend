@@ -1,0 +1,148 @@
+@import "../vars";
+
+
+
+.work-parts__main-table {
+  width: 100%;
+
+  &__thead{
+    position: sticky;
+    top: 100px;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+  }
+
+  &__title{
+    color: $main_color;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 30px;
+  }
+
+  &__button {
+    display: block;
+    margin: 30px;
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: darkblue;
+    }
+  }
+
+  &__tbody {
+    transform: translateY(25px);
+  }
+
+  &__columns {
+    position: relative;
+    background-color: $main_gentle_color;
+  }
+
+
+  &__column-name {
+    height: 65px;
+    font-size: 20px;
+    font-weight: 400;
+    color: $gray_color;
+    vertical-align: center;
+    &__img {
+      padding: 0;
+      margin: 0;
+      max-width: 60px;
+      width: 30px; // Ширина изображения для данного класса
+      height: 30px; // Добавляем фиксированную высоту
+      object-fit: contain; // Убедитесь, что изображение сохраняет пропорции
+    }
+  }
+
+  &__value {
+    text-align: right;
+    //padding: 0px;
+    width: 270px;
+    max-width: 270px;
+    height: 45px;
+    border: 2px solid $main_gentle_color;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    &:nth-child(4) {
+      div:nth-child(1) {
+        color: $gray_color;
+      }
+    }
+    input {
+      font-size: 18px;
+      text-align: right;
+      border: none;
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0 5px;
+    }
+    select {
+      font-size: 18px;
+      text-align: left;
+      border: none;
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0 5px;
+    }
+    &:hover {
+      border: 2px solid $gray_color;
+    }
+  }
+
+
+  &__value__img {
+    text-align: center;
+    justify-content: center;
+    max-width: 120px;
+    height: 30px;
+  }
+
+  &__value__red {
+    background-color: rgba(255, 105, 100, 0.8);
+  }
+
+  &__value__literal {
+    text-align: left;
+    input{
+      text-align: left;
+    }
+  }
+
+  &__value__select {
+    overflow: visible;
+    text-align: left;
+    border: none;
+    box-sizing: border-box;
+  }
+  &__value__bold{
+    font-weight: bold;
+  }
+}
+
+@media (hover: hover) {
+  .work-parts__main-table__values{
+    transition: all 0.3s;
+    &:hover{
+      background-color: $gentle_color;
+    }
+  }
+}
+
+.work-parts__main-table__necessary-field{
+  border: 2px solid rgba(245, 110, 110, 1);
+}

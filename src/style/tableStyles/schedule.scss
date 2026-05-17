@@ -1,0 +1,135 @@
+@import "../vars";
+
+.schedule__main-table {
+  width: 100%;
+  transform: translateY(330px);
+
+  &__table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+
+  &__thead {
+    // Хедер скрыт — заголовки отображаются через SharedChessHeader
+    display: none;
+  }
+
+  &__tbody {
+    transform: translateY(0);
+  }
+
+  &__columns {
+    position: relative;
+  }
+
+  &__new-row {
+    position: relative;
+    border: 1px solid $main_gentle_color;
+
+    input {
+      text-align: center;
+      border: none;
+    }
+  }
+
+  &__column-name {
+    font-size: 13px;
+    font-weight: 400;
+    color: $gray_color;
+    vertical-align: bottom;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 4px 2px;
+
+    &--employee {
+      width: 4.6875vw;
+      min-width: 4.6875vw;
+      max-width: 4.6875vw;
+    }
+  }
+
+  &__value {
+    text-align: left;
+    height: 24px;
+    border: 1px solid $main_gentle_color;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    font-size: 12px;
+    padding: 1px 4px;
+
+    input {
+      font-size: 12px;
+      text-align: left;
+      border: none;
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0 2px;
+    }
+
+    &:hover {
+      border: 1px solid $gray_color;
+    }
+
+    &--spacer {
+      border: none;
+      background: transparent;
+      &:hover {
+        border: none;
+      }
+    }
+
+    // Ячейка сохраняется (оптимистично обновлена, ждёт ответа сервера)
+    &--pending {
+      opacity: 0.55;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 4px,
+        rgba(0, 132, 140, 0.08) 4px,
+        rgba(0, 132, 140, 0.08) 8px
+      );
+    }
+
+    // Ячейка с ошибкой сохранения — выделите снова для повторной попытки
+    &--error {
+      background-color: rgba(245, 110, 110, 0.12) !important;
+      outline: 1px solid rgba(245, 110, 110, 0.5);
+      cursor: pointer;
+      &:hover {
+        background-color: rgba(245, 110, 110, 0.22) !important;
+        border-color: rgba(245, 110, 110, 0.7);
+      }
+    }
+  }
+
+  &__value__money {
+    text-align: right;
+    input {
+      text-align: right;
+    }
+  }
+
+  &__value__select {
+    white-space: normal;
+    overflow: visible;
+    text-align: left;
+    border: none;
+    box-sizing: border-box;
+  }
+}
+
+@media (hover: hover) {
+  .schedule__main-table__values {
+    transition: all 0.3s;
+    &:hover {
+      background-color: $gentle_color;
+    }
+  }
+}

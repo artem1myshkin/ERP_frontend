@@ -1,0 +1,239 @@
+@import "../vars";
+.delete-icon {
+  margin: 0;
+  width: auto;
+  height: 25px; // Оставляем без изменений
+}
+
+.table-icon {
+  margin-bottom: -5px;
+  padding: 0;
+  width: auto;
+  height: 20px;
+}
+
+
+  .list__main-table__thead {
+    position: sticky;
+    top: 185px;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+  .list__main-table__thead__shown {
+    position: sticky;
+    top: 335px;
+    z-index: 150;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+.list__main-table {
+  width: 100%;
+
+  &__table {
+    width: 100%;
+    max-width: 1920px;
+    padding: 0;
+    margin: 0;
+  }
+
+  &__tbody {
+    transform: translateY(35px);
+  }
+
+  &__columns {
+    padding: 0;
+    margin: 0;
+    position: relative;
+  }
+
+  &__column-name {
+    padding: 0;
+    margin: 0;
+    max-width: 100px;
+    font-size: 1vw;
+    font-weight: 400;
+    color: $gray_color;
+    vertical-align: bottom;
+
+    &__img {
+      padding: 0;
+      margin: 0;
+      max-width: 40px;
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+  }
+
+  &__value {
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    width: 100px;
+    font-size: 0.85vw;
+    height: 36px;
+    max-width: 130px;
+    border: 2px solid $main_gentle_color;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    &:nth-child(4) {
+      div:nth-child(1) {
+        color: $gray_color;
+      }
+    }
+    &:nth-child(3) {
+      div:nth-child(1) {
+        color: $gray_color;
+      }
+    }
+    &.single-input {
+      input {
+        font-size: 0.85vw;
+        text-align: left;
+        border: none;
+        width: 100%;
+        height: 36px;
+        box-sizing: border-box;
+        margin: 0;
+      }
+    }
+    &.double-input {
+      justify-content: space-between;
+      input {
+        width: 40%;
+        height: 36px;
+        margin-left: 5px;
+      }
+    }
+    &:hover {
+      border: 2px solid $gray_color;
+    }
+  }
+
+  &__value__important {
+    font-size: 0.85vw;
+    text-align: left;
+    width: 160px;
+    max-width: 180px;
+    box-sizing: border-box;
+    height: 36px;
+    &.single-input {
+      input {
+        font-size: 0.85vw;
+        text-align: left;
+        border: none;
+        width: 100%;
+        height: 36px;
+        box-sizing: border-box;
+        margin: 0;
+      }
+    }
+    &.double-input {
+      text-align: left;
+      justify-content: space-between;
+      width: calc(100% - 10px);
+      input {
+        width: 40%;
+        height: 36px;
+        margin-left: 5px;
+      }
+    }
+  }
+
+    &__value__money {
+    text-align: right;
+    max-width: 80px;
+      height: 36px;
+      input {
+        text-align: right;
+        font-size: 0.85vw;
+        border: none;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+        margin: 0;
+      }
+
+  }
+
+  &__value__img {
+    text-align: center;
+    justify-content: center;
+    width: 40px;
+    max-width: 40px;
+    height: 36px;
+  }
+
+  &__released{
+    background: green;
+  }
+
+  &__noout{
+    background: red;
+  }
+
+  &__late{
+    background: red;
+  }
+
+  &__need-pay{
+    background: #50543f;
+  }
+
+  &__duplicate-phone{
+    background: crimson;
+  }
+
+  &__prepayment{
+    text-decoration: line-through;
+  }
+
+  &__carname{
+    background: yellow;
+  }
+
+  &__status-red{
+    background: red;
+  }
+
+  &__status-palegreen{
+    background: palegreen;
+  }
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  margin: 0;
+  accent-color: #1890ff;
+}
+
+@media (hover: hover) {
+  .list__main-table__values {
+    transition: all 0.3s;
+    &:hover {
+      background-color: $gentle_color;
+    }
+  }
+}
+
+.list__main-table__new-car {
+  animation: highlightRow 1s ease-in-out infinite alternate;
+}
+
+@keyframes highlightRow {
+    from {
+        outline: 2px solid rgba(245, 110, 110, 0.6);
+        background-color: #ffffff;
+    }
+    to {
+        outline: 2px solid rgba(245, 110, 110, 1);
+        background-color: $gentle_color;
+    }
+}

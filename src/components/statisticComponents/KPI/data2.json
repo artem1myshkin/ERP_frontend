@@ -1,0 +1,26 @@
+[
+  {
+    "efficiency": "% дохода брутто к заработной плате рабочих",
+    "weight": 30,
+    "plan": 150,
+    "fact": null,
+    "percent": null,
+    "id": 1
+  },
+  {
+    "efficiency": "% запчастей",
+    "weight": 40,
+    "plan": 19,
+    "fact": null,
+    "percent": null,
+    "id": 2
+  },
+  {
+    "efficiency": "% расходных материалов",
+    "weight": 30,
+    "plan": 8,
+    "fact": null,
+    "percent": null,
+    "id": 3
+  }
+]

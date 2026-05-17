@@ -1,0 +1,104 @@
+@import "../vars";
+
+.select-container{
+  margin-left: 34px;
+  width: 404px;
+  height: 45px;
+  background-color: $bg-color-input;
+  &:hover {
+    filter: brightness(0.9);
+  }
+}
+
+.profit-calculation-modal{
+  padding: 10px 0;
+  position: relative;
+
+  &__inner{
+    text-align: center;
+  }
+
+  &__title-inner{
+    display: flex;
+    margin-bottom: 30px;
+  }
+
+  &__title{
+    position: relative;
+    text-align: left;
+    color: $main_color;
+    margin-left: 20px;
+  }
+
+  &__form{
+    margin-bottom: 0px;
+    label{
+      margin-top: 5px;
+      font-size: 16px;
+    }
+    input{
+      text-align: center;
+      width: 400px;
+      height: 35px;
+      border-radius: 5px;
+      background-color: #D9D9D9;
+      border: none;
+      //padding: 8px 80px;
+      &:hover {
+        filter: brightness(0.9);
+      }
+    }
+    select{
+      text-align: center;
+      border-radius: 5px;
+      width: 400px;
+      background-color: #D9D9D9;
+      border: none;
+      padding: 8px 80px;
+      &:hover {
+        filter: brightness(0.9);
+      }
+    }
+  }
+}
+
+
+@media (hover: hover) {
+  .profit-calculation-modal__elem:hover{
+     background: $gentle_color;
+  }
+}
+
+
+.create-the-car-button{
+  padding: 8px 30px;
+  border-radius: 5px;
+  background-color: #514DDF;
+  margin-bottom: 15px;
+  color: #ffffff;
+  border: none;
+  &:hover {
+    filter: brightness(0.9);
+  }
+}
+
+.add-the-car-button{
+  padding: 8px 60px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2AA8EF;
+  margin-right: 70px;
+  &:hover {
+    filter: brightness(0.9);
+  }
+}
+
+.cancel-the-add-tos-button{
+  padding: 8px 60px;
+  border: none;
+  border-radius: 5px;
+  background-color: #F56E6E;
+  &:hover {
+    filter: brightness(0.9);
+  }
+}

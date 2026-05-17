@@ -1,0 +1,56 @@
+@import "../vars";
+
+.general-change-modal{
+  padding: 30px 60px 100px;
+  position: relative;
+
+  &__inner{
+    text-align: center;
+
+  }
+  &__title{
+    color: $main_color;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+&__form{
+    margin-bottom: 60px;
+    label{
+      font-size: 12px;
+    }
+    input{
+      text-align: center;
+      border-radius: 5px;
+      background-color: #D9D9D9;
+      border: none;
+      padding: 8px 80px;
+      margin-bottom: 10px;
+    }
+    select{
+      text-align: center;
+      border-radius: 5px;
+      background-color: #D9D9D9;
+      border: none;
+      padding: 8px 80px;
+      margin-bottom: 10px;
+    }
+  }
+}
+
+
+.save-button{
+  padding: 5px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2AA8EF;
+  margin-right: 30px;
+}
+
+.cancel-the-changes-button{
+  padding: 5px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #F56E6E;
+}

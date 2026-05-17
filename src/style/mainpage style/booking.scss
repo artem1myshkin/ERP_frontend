@@ -1,0 +1,55 @@
+@import "../vars";
+
+.main-page__booking{
+  &-title{
+    margin-bottom: 15px;
+  }
+  &-subtitle{
+    text-align: center;
+    font-weight: 300;
+    font-size: 40px;
+    line-height: 58px;
+    margin-bottom: 135px;
+  }
+  &-input{
+    label{
+      display: block;
+      font-size: 32px;
+      font-weight: 300;
+      margin-bottom: 20px;
+    }
+    input{
+      margin-bottom: 25px;
+      width: 100%;
+      padding: 25px 17px;
+      border: 1px rgba(0, 0, 0, 0.4) solid;
+      font-size: 24px;
+      color: $main_color;
+      &::placeholder{
+        color: $main_color;
+      }
+    }
+  }
+  &-form{
+    &__btn{
+      text-align: center;
+    }
+    &__button{
+      margin-top: 25px;
+      border: none;
+      background-color: $main_color;
+      padding: 30px;
+      color: #ffffff;
+      font-size: 32px;
+      border-radius: 50px;
+      margin-bottom: 55px;
+    }
+  }
+  &-politics{
+    text-align: center;
+    a{
+      text-decoration: underline;
+      padding-bottom: 20px;
+    }
+  }
+}

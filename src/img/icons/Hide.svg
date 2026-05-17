@@ -1,0 +1,18 @@
+<svg width="45" height="46" viewBox="0 0 45 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фон в виде эллипса -->
+  <ellipse cx="22.5" cy="23.2211" rx="22.5" ry="22.2314" fill="#55E1E1"/>
+
+  <!-- Форма глаза с острыми углами, вписанная в круг -->
+  <path d="M7 23 Q22.5 4, 38 23 Q22.5 42, 7 23 Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Радужка -->
+  <circle cx="22.5" cy="23" r="7" fill="#55E1E1"/>
+
+  <!-- Зрачок -->
+  <circle cx="22.5" cy="23" r="4" fill="#ffffff"/>
+
+  <!-- Блик на зрачке -->
+  <circle cx="24" cy="21.5" r="2" fill="#55E1E1"/>
+
+  <line x1="10" y1="37" x2="35" y2="9" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+</svg>

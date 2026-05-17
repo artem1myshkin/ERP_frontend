@@ -1,0 +1,51 @@
+@import "../vars";
+
+.main-page__header{
+  transition: all 0.3s;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 0;
+  background-color: #EEF7FC;
+  &-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &-logo{
+    h2{
+      color: $main_color;
+      font-weight: bold;
+    }
+  }
+  &-nav{
+    display: flex;
+    justify-content: space-between;
+    &-elem{
+      color: #000;
+      padding-right: 60px;
+      font-weight: bold;
+    }
+  }
+  &-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  &-btn{
+    background-color: $main_color;
+    border: none;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 20px;
+  }
+}
+
+.is-sticky {
+  z-index: 100;
+  padding: 15px 0;
+  box-shadow: 0 2px 24px 0 rgb(0 0 0 / 15%);
+  transition: all 0.3s;
+}

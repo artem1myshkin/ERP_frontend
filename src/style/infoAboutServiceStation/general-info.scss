@@ -1,0 +1,220 @@
+@import "../vars";
+
+.edit-icon{
+  border: none;
+  background: $bg-color-input;
+  width: 35px;
+  height: auto;
+  &:hover {
+    background: $bg-color;
+  }
+}
+
+.general-info{
+
+  &__inner {
+    width: 800px;
+    display: inline-block;
+    background-color: $bg-color;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+  }
+
+  &__info-container{
+    h5 {
+      display: flex;
+      color: $main_color;
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      margin-left: 30px;
+      justify-content: center;
+    }
+    .info-list{
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      .info-item{
+        display: flex;
+        flex-direction: row;
+        margin-left: 45px;
+
+        gap: 30px;
+        span{
+          color: $main_color;
+        }
+        input{
+          background-color: $bg-color-input;
+          width: 250px;
+          height: 30px;
+          font-size: 24px;
+          border: none;
+          outline: none;
+          padding-left: 15px;
+          border-bottom: 1px solid black;
+        }
+        span, p {
+          font-size: 26px;
+          display: table;
+          border-bottom: 1px solid black;
+          padding-bottom: 2px;
+        }
+      }
+    }
+  }
+  &__button-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-left: 45px;
+    margin-top: 20px;
+    button{
+      background-color: #2AA8EF;
+      border-radius: 10px;
+      width: 175px;
+      height: 35px;
+      font-size: 18px;
+      color: white;
+      cursor: pointer;
+      border: none;
+      outline: none;
+      &:hover {
+        filter: brightness(0.8);
+      }
+    }
+    .save{
+      background-color: #0ceeb6;
+      color: black;
+      &:hover {
+        filter: brightness(0.8);
+      }
+    }
+    .cancel{
+      background-color: #F56E6E;
+      &:hover {
+        filter: brightness(0.8);
+      }
+    }
+  }
+
+  &__users-container {
+    h5 {
+      display: flex;
+      color: $main_color;
+      font-size: 32px;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 10px;
+      margin-left: 30px;
+      justify-content: center;
+    }
+  }
+
+  &__users-list {
+    li {
+      display: flex;
+      justify-content: space-between; // Разделяем текст и кнопки
+      align-items: center; // Выравниваем по центру вертикально
+      font-size: 26px;
+      margin-top: 10px;
+      margin-left: 30px;
+
+      .users-info {
+        display: flex;
+        align-items: center; // Центрируем вертикально
+        flex-grow: 1; // Позволяем тексту занимать доступное пространство
+
+        .users-name {
+          margin-right: 5px; // Отступ между именем и позицией
+        }
+
+        .users-position {
+          font-style: italic; // Курсив для позиции
+        }
+      }
+
+      .users-actions {
+        display: flex;
+        margin-left: auto; // Сдвигаем кнопки вправо
+        margin-right: 25px;
+      }
+    }
+  }
+
+  &__adding{
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    &-text{
+      color: $main_color;
+      font-size: 26px;
+      margin-left: 30px;
+      margin-top: 5px;
+      &:hover {
+        border-bottom: 2px solid $main_color;
+      }
+    }
+    &-link{
+      margin-left: 30px;
+    }
+    &-img{
+      &:hover {
+        filter: brightness(0.9);
+      }
+    }
+  }
+
+}
+
+.edit-users-form {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  select,
+  input {
+    background-color: $bg-color-input;
+    width: 160px;
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    border-bottom: 1px solid black;
+  }
+
+  button {
+    background-color: #2AA8EF;
+    border-radius: 10px;
+    width: 150px;
+    height: 45px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    &:hover {
+      background-color: blue;
+    }
+  }
+}
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-left: auto;
+  margin-right: 45px;
+}
+.input-container-adding{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: 45px;
+}
+.input-container{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+ }

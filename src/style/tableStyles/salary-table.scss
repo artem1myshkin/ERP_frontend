@@ -1,0 +1,143 @@
+@import "../vars";
+
+.delete-icon {
+  width: auto;
+  height: 20px;
+}
+
+.salary_value_img {
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  width: 40px;
+  height: 36px;
+  max-width: 40px;
+}
+
+.salary__main-table {
+  width: 100%;
+
+  &__thead{
+    position: sticky;
+    top: 175px;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+  }
+
+  &__tbody {
+    transform: translateY(25px);
+  }
+
+  &__columns {
+    position: relative;
+  }
+
+  &__new-row {
+    position: relative;
+    border: 2px solid $main_gentle_color;
+
+    input {
+      text-align: center;
+      border: none;
+    }
+  }
+
+
+  &__column-name {
+    font-size: 1vw;
+    font-weight: 400;
+    color: $gray_color;
+    vertical-align: bottom;
+    &__img {
+      padding: 0;
+      margin: 0;
+      max-width: 40px;
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+  }
+
+  &__value {
+    text-align: right;
+    width: 300px;
+    max-width: 300px;
+    font-size: 0.85vw;
+    height: 36px !important;
+    border: 2px solid $main_gentle_color;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    &:nth-child(4) {
+      div:nth-child(1) {
+        color: $gray_color;
+      }
+    }
+    input {
+        font-size: 0.85vw;
+        text-align: right;
+        border: none;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0 5px;
+  }
+    &:hover {
+      border: 2px solid $gray_color;
+    }
+}
+
+  &__value__literal {
+    text-align: left;
+    input{
+      text-align: left;
+    }
+  }
+
+  &__value__select {
+        overflow: visible;
+        text-align: left;
+        border: none;
+        box-sizing: border-box;
+  }
+
+  &__value__img {
+    text-align: center;
+    justify-content: center;
+    width: 40px;
+    max-width: 40px;
+    height: 36px !important;
+  }
+
+}
+
+@media (hover: hover) {
+  .salary__main-table__values{
+    transition: all 0.3s;
+    &:hover{
+      background-color: $gentle_color;
+    }
+  }
+}
+
+.salary__main-table__new-element{
+    animation: highlightRow 1s ease-in-out infinite alternate;
+}
+
+@keyframes highlightRow {
+    from {
+        outline: 2px solid rgba(245, 110, 110, 0.6);
+        background-color: #ffffff;
+    }
+    to {
+        outline: 2px solid rgba(245, 110, 110, 1);
+        background-color: $gentle_color;
+    }
+}
+
+.salary__main-table__necessary-field{
+    border: 2px solid rgba(245, 110, 110, 1);
+}

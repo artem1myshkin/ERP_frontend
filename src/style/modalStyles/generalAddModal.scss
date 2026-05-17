@@ -1,0 +1,119 @@
+@import "../vars";
+
+
+.titles-container {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  flex-direction: column;
+}
+.active-name{
+  border-bottom: 2px solid $main_color;
+}
+.active-exp{
+  border-bottom: 2px $main_color solid;
+}
+.general-add-modal{
+  padding: 20px 0 60px;
+  position: relative;
+
+  &__inner{
+    text-align: center;
+  }
+
+  &__title{
+    cursor: pointer;
+    display: inline-block;
+    color: $main_color;
+    margin: 0 0 10px;
+    transition: all 0.2s;
+    &:hover{
+      border-bottom: 2px $main_color solid;
+    }
+  }
+
+  &__form{
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    label{
+      font-size: 12px;
+    }
+    input{
+      text-align: center;
+      border-radius: 5px;
+      background-color: #D9D9D9;
+      border: 2px solid #D9D9D9;
+      padding: 8px 80px;
+      margin-bottom: 10px;
+    }
+    select{
+      text-align: center;
+      border-radius: 5px;
+      background-color: #D9D9D9;
+      border: none;
+      padding: 8px 80px;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style-type: none; // Убираем маркеры списка
+      padding: 0; // Убираем отступы
+      margin: 0; // Убираем отступы
+      display: flex; // Используем flexbox для центрирования элементов
+      flex-direction: column; // Располагаем элементы вертикально
+      align-items: center; // Центрируем элементы по горизонтали
+      width: 100%; // Задаем ширину для ul, чтобы элементы могли центрироваться
+    }
+
+    li {
+      justify-content: center;
+      border-radius: 10px ;
+      width: 320px; // Ширина элемента списка
+      background-color: $main_gentle_color; // Задаем фон элемента списка
+      text-align: center; // Центрируем текст внутри элемента списка
+      cursor: pointer;
+      margin-bottom: 5px;
+
+      &:hover {
+        background-color: darken($main_gentle_color, 10%); // Темнее при наведении
+      }
+    }
+  }
+}
+
+
+.add-button{
+  padding: 8px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2AA8EF;
+  margin-right: 70px;
+  transition: all 0.2s;
+  &:disabled {
+    background-color: $main_gentle_color;
+    cursor: not-allowed;
+  }
+}
+
+.cancel-the-add-tos-button{
+  padding: 8px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #F56E6E;
+}
+
+.needs_to_be_filled_out{
+  border: 2px #F56E6E solid !important;
+  &-message{
+    position: absolute;
+    left: 140px;
+    bottom: 110px;
+    background-color: #F56E6E;
+    padding: 5px 10px;
+    color: #ffffff;
+    font-weight: 400;
+    border-radius: 10px;
+  }
+}

@@ -1,0 +1,68 @@
+@import "../vars";
+
+.dds-table__thead {
+    position: sticky;
+    top: 100px;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+
+
+.dds-table {
+
+  &__tbody {
+    transform: translateY(125px);
+  }
+
+  &__columns {
+    position: relative;
+
+  }
+
+  &__column-name {
+    padding: 0 22px;
+    font-size: 20px;
+    font-weight: 400;
+    color: $gray_color;
+    vertical-align: bottom;
+  }
+
+&__value {
+    text-align: right;
+    //padding: 0px;
+    width: 250px;
+    height: 30px;
+    border: 2px solid $main_gentle_color;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    &:nth-child(4) {
+      div:nth-child(1) {
+        color: $gray_color;
+      }
+    }
+}
+
+
+  &__value__literal {
+    text-align: left;
+  }
+
+  &__value_type2 {
+    background: $main_gentle_color;
+    font-size: 22px;
+    font-weight: 600;
+  }
+}
+
+@media (hover: hover) {
+  .dds-table__values{
+    transition: all 0.3s;
+    &:hover{
+      background-color: $gentle_color;
+    }
+  }
+}

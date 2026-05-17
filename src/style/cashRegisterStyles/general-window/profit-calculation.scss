@@ -1,0 +1,68 @@
+@import "../../vars";
+
+
+.profit-calculation{
+
+  background: $gentle_color;
+
+  &__inner{
+    display: flex;
+    text-align: center;
+    padding-top: 20px;
+  }
+
+  &__name{
+    display: flex;
+    margin-right: 90px;
+  }
+
+  &__general{
+    margin-right: 30px;
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  &__daily{
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+
+  }
+
+  &__select-date{
+    display: flex;
+  }
+
+  &__link{
+    margin-right: 15px;
+    margin-left: 15px;
+    transform: translateY(-5px);
+  }
+
+  &__text{
+    font-size: 24px;
+  }
+  @media (hover: hover) {
+    .profit-calculation__link-img {
+      transition: all 0.3s linear;
+      &:hover {
+        filter: brightness(0.9);
+      }
+    }
+  }
+  @media (hover: hover) {
+    .profit-calculation__text {
+      transition: all 0.3s linear;
+      &:hover {
+        color: darkblue;
+        filter: brightness(0.9);
+      }
+    }
+  }
+
+  &__line{
+    background: rgba(0, 132, 140, 0.6);
+    max-width: 1200px;
+  }
+}

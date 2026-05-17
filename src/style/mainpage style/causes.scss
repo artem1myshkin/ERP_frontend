@@ -1,0 +1,24 @@
+@import "../vars";
+
+.main-page__causes{
+  margin-bottom: 180px;
+  &-title{
+    margin-bottom: 150px;
+  }
+  &-inner{
+    padding: 70px 0;
+    background-color: $bg_color;
+  }
+  &-text{
+    text-align: center;
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 52px;
+  }
+  &-text{
+    margin-bottom: 60px;
+    &:nth-child(4){
+      margin-bottom: 0;
+    }
+  }
+}

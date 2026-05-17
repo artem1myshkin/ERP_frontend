@@ -1,0 +1,45 @@
+@import "../vars";
+
+.main-page__functional {
+  margin-bottom: 235px;
+
+  &-title {
+    margin-bottom: 140px;
+  }
+
+  &-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 80px;
+    grid-row-gap: 80px;
+  }
+
+  &-card {
+    padding: 65px 50px 100px;
+    background-color: $gentle_color;
+
+    &__title {
+      font-size: 32px;
+      color: $main_color;
+      line-height: 46px;
+      font-weight: 900;
+      margin-bottom: 35px;
+    }
+
+    &__text {
+      font-size: 26px;
+      line-height: 38px;
+      font-weight: 500;
+    }
+  }
+}
+
+@media (hover: hover) {
+  .main-page__functional-card {
+    transition: all 0.3s;
+    &:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px 0 rgba(0, 0, 0, 0.25);
+    }
+  }
+}

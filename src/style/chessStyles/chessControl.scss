@@ -1,0 +1,74 @@
+@import "../vars";
+
+
+.chess-control {
+  background-color: $gentle_color;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  &-inner {
+    display: flex;
+  }
+
+  &-name {
+    margin-left: 30px;
+    font-size: 32px;
+  }
+
+  &-hidding {
+    display: flex;
+    justify-content: start;
+    opacity: 0; // Изначально скрываем элемент
+    transition: opacity 0.3s ease; // Плавный переход для изменения прозрачности
+
+    &.visible {
+      opacity: 1; // Показываем элемент
+    }
+
+    &.hidden {
+      opacity: 0; // Скрываем элемент
+      pointer-events: none; // Отключаем взаимодействие с элементом
+    }
+
+    &__link {
+      left: 205px;
+      position: absolute;
+      transform: translateY(-5px);
+      cursor: pointer; // Указываем, что элемент кликабельный
+    }
+
+    @media (hover: hover) {
+      .chess-control-hidding__img {
+        transition: all 0.3s linear;
+        &:hover {
+          filter: brightness(0.9);
+        }
+      }
+    }
+
+    &__text {
+      position: absolute;
+      left: 275px;
+      height: 30px;
+      font-size: 20px;
+      font-weight: 400;
+      cursor: pointer; // Указываем, что элемент кликабельный
+    }
+
+    @media (hover: hover) {
+      .chess-control-hidding__text {
+        transition: all 0.3s linear;
+        &:hover {
+          border-bottom: 1px $main_color solid;
+        }
+      }
+    }
+  }
+
+  &-line {
+    margin-left: 30px;
+    margin-top: 15px;
+    background-color: rgba(0, 132, 140, 0.6);
+    max-width: 1200px;
+  }
+}

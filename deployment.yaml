@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: refresh-web
+  labels:
+    app: refresh-web
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: refresh-web
+  template:
+    metadata:
+      labels:
+        app: refresh-web
+    spec:
+      containers:
+        - name: refresh-web
+          image: refresh-web:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5173
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "200m"
+              memory: "256Mi"

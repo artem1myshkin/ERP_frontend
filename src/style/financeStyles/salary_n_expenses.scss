@@ -1,0 +1,11 @@
+@import "../vars";
+
+.content_container{
+  z-index: 100;
+  position: relative;
+}
+.add-button_container{
+  position: sticky;
+  top: 100px;
+  z-index: 1000;
+}

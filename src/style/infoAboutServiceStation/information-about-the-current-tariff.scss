@@ -1,0 +1,70 @@
+@import "../vars";
+
+.information-about-the-current-tariff {
+
+  &__inner {
+    width: 800px;
+    display: inline-block;
+    background-color: $bg-color;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 15px;
+
+  }
+
+    &__employees {
+    display: inline-block;
+    margin-bottom: 15px;
+  }
+
+  &__info {
+    display: flex;
+    margin-bottom: 15px;
+  }
+
+  &__employees-content {
+    display: flex;
+    margin-bottom: 15px;
+        h5 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      margin-left: 30px;
+    }
+  }
+
+  &__tariff {
+    margin-right: 40px;
+  }
+
+  &__left {
+    margin-right: 40px;
+  }
+
+  &__tariff,
+  &__left,
+  &__users-count,
+  &__employees-head,
+  &__employees-list{
+    h5 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      margin-left: 30px;
+    }
+
+    p {
+      font-size: 32px;
+      margin-top: 10px;
+      margin-left: 30px;
+    }
+  }
+
+  &__settings{
+    font-size: 26px;
+    font-weight: 600;
+    color: $gray_color;
+    cursor: pointer;
+    margin-left: 30px;
+  }
+}

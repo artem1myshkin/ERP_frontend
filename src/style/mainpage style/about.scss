@@ -1,0 +1,42 @@
+@import "../vars";
+
+.main-page__about {
+  background-color: $bg_color;
+  padding: 50px 0;
+  margin-bottom: 140px;
+
+  &-inner {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &-left,
+  &-right {
+    flex-basis: 560px;
+  }
+
+  &-left {
+    transform: translateY(55px);
+    &__title {
+      font-size: 40px;
+      font-weight: 600;
+      line-height: 58px;
+      margin-bottom: 25px;
+
+      span {
+        color: $main_color;
+      }
+    }
+
+    &__text {
+      font-weight: 500;
+      line-height: 36px;
+    }
+  }
+  &-right{
+    &__text{
+      font-weight: 500;
+      line-height: 36px;
+    }
+  }
+}

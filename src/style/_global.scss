@@ -1,0 +1,70 @@
+@import "vars";
+
+*{
+  margin: 0;
+}
+
+html,
+body{
+  height: 100%;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+body{
+  font-size: 20px;
+  line-height: 32px;
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.big-container{
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.table-container{
+  max-width: 1860px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.info-container{
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+a{
+  line-height: 28px;
+  text-decoration: none;
+  color: #000000;
+}
+
+.title{
+  text-align: center;
+  font-size: 64px;
+  line-height: 92px;
+  text-transform: uppercase;
+  font-weight: 400;
+  span{
+    color: $main_color;
+  }
+}
+
+ul{
+  list-style: none;
+  padding: 0;
+}
+

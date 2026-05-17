@@ -1,0 +1,78 @@
+@import "../vars";
+
+.header_container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.header {
+  background-color: $gentle_color;
+  padding-top: 30px;
+  padding-bottom: 40px;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
+
+  &-inner {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &-logo {
+    margin-right: 55px;
+    font-size: 32px;
+
+    span {
+      color: $main_color;
+    }
+  }
+
+  &-navigation {
+    &-list {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: space-between; /* Разделение элементов */
+
+      li {
+        margin-right: 40px;
+        font-size: 24px;
+        font-weight: 500;
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      li:last-child {
+        margin-left: auto;
+        margin-right: 0;
+      }
+
+      &__item__last {
+        margin-left: 350px; /* Отодвинуть к правому краю */
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 30px; /* Отступ справа */
+      }
+
+      .header-image {
+        width: 24px;
+        height: 24px;
+      }
+
+      @media (hover: hover) {
+        .header-navigation-list__link {
+          transition: all 0.3s linear;
+          &:hover {
+            border-bottom: 1px $main_color solid;
+          }
+        }
+      }
+    }
+  }
+}

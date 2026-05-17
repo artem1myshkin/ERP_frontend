@@ -1,0 +1,55 @@
+@import "../../vars";
+
+.change-finance-expenses {
+  background: $gentle_color;
+
+  &__inner{
+    display: flex;
+    text-align: center;
+    padding-bottom: 30px;
+  }
+
+  &__name{
+    display: flex;
+    margin-right: 90px;
+  }
+
+  &__salary{
+    margin-right: 30px;
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  &__expenses{
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+
+  }
+
+  &-all__salary__table{
+    display: flex;
+    &__link{
+      margin-right: 25px;
+      margin-left: 25px;
+      transform: translateY(-5px);
+    }
+  }
+
+
+  &__line{
+    background: rgba(0, 132, 140, 0.6);
+    max-width: 150px;
+  }
+
+  &__text{
+    font-size: 24px;
+  }
+
+
+}
+
+.active-name{
+  border-bottom: 2px solid $main_color;
+}

@@ -1,0 +1,33 @@
+﻿.chess_control-container{
+  position: fixed; /* Фиксируем контейнер шахмат */
+  top: 100px; /* Устанавливаем отступ, чтобы не перекрывать заголовок */
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.first-table_container {
+  will-change: max-height, opacity;
+  position: fixed;
+  top: 330px;
+  left: 0;
+  right: 0;
+  z-index: 2100;
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+
+  &.shown {
+    transform: translateY(0);
+    opacity: 1;
+    overflow: visible;
+    pointer-events: auto;
+  }
+
+  &.hidden {
+    transform: translateY(-20px);
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+}
+

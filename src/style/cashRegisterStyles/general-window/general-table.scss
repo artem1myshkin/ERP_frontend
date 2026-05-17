@@ -1,0 +1,25 @@
+@import "../../vars";
+
+.general-cash-register-general-table {
+  padding-top: 30px;
+  padding-bottom: 10px;
+  background: $gentle_color;
+  margin-bottom: 30px;
+
+  table{
+    margin-bottom: 40px;
+
+  }
+
+  &__safe,
+  &__debt{
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    span{
+      margin-left: 50px;
+    }
+  }
+}
+
+

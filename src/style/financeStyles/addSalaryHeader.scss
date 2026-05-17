@@ -1,0 +1,94 @@
+@import "../vars";
+
+
+.add__salary{
+  background-color: $gentle_color;
+  padding-top: 20px;
+  &-inner{
+    display: flex;
+    padding-bottom: 10px;
+  }
+
+  &-name{
+    margin-right: 120px;
+    font-size: 32px;
+  }
+
+  &-adding{
+    display: flex;
+    &__link{
+      margin-right: 25px;
+      margin-left: 25px;
+      transform: translateY(-5px);
+    }
+
+    &__selected{
+      margin-bottom: 10px;
+      border-bottom: 2px solid $main_color;
+    }
+
+    @media (hover: hover) {
+      .add__salary-adding__img {
+        transition: all 0.3s linear;
+        &:hover {
+          filter: brightness(0.9);
+        }
+      }
+    }
+    @media (hover: hover) {
+      .add__salary-adding__text {
+        transition: all 0.3s linear;
+        &:hover {
+          color: darkblue;
+          filter: brightness(0.9);
+        }
+      }
+    }
+  }
+
+
+
+  &-another__table{
+    display: flex;
+    transition: opacity 0.3s ease;
+
+    &.visible {
+      opacity: 1;
+    }
+
+    &.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    &__text{
+      position: absolute;
+      left: 910px;
+    }
+
+    &__link{
+      position: absolute;
+      left: 815px;
+      margin-right: 25px;
+      margin-left: 25px;
+      transform: translateY(-5px);
+    }
+    &__img{
+      &:hover{
+        filter: brightness(0.9);
+      }
+    }
+  }
+
+  @media (hover: hover) {
+    .add__salary-another__table__text {
+      transition: all 0.3s linear;
+      &:hover {
+        color: darkblue;
+        filter: brightness(0.9);
+        margin-bottom: 10px;
+        border-bottom: 1px solid $main_color;
+      }
+    }
+  }
+}

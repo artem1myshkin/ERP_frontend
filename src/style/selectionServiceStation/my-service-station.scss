@@ -1,0 +1,31 @@
+@import "../vars";
+
+.my-service-station {
+  background-color: $main_gentle_color;
+  border-radius: 10px;
+  position: relative;
+  &:hover{
+    filter: brightness(0.75);
+  }
+  &__inner {
+    padding: 30px 60px 30px 30px;
+    height: 300px;
+    width: 450px;
+  }
+
+  &__title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  &__date-text {
+    font-size: 26px;
+  }
+
+  &__employees {
+    position: absolute;
+    bottom: 30px;
+    font-size: 28px;
+    font-weight: 500;
+  }
+}

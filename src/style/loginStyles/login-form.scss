@@ -1,0 +1,431 @@
+@import "../vars";
+
+@media (max-width: $breakpoint_xxxl) {
+  .login-form {
+  flex-basis: 1000px;
+
+  &__inner {
+    padding-left: 30px;
+    padding-top: 85px;
+  }
+
+  &__logo {
+    font-size: 72px;
+    font-weight: bold;
+    color: $main_color;
+  }
+
+  &__form-inner {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 62px;
+    font-weight: 400;
+    margin-bottom: 60px;
+  }
+
+  &__label {
+    display: block;
+    text-align: left;
+    font-size: 30px;
+    color: #333333;
+    margin-bottom: 5px;
+    transform: translateX(-20px);
+  }
+
+  &__input {
+    transform: translateX(-20px);
+    width: 100%;
+    margin-bottom: 40px;
+    border: 1px #333333 solid;
+    padding: 10px 20px;
+    font-size: 30px;
+    border-radius: 10px;
+  }
+
+  &__button {
+    margin-top: 80px;
+    padding: 10px 45px;
+    border: none;
+    background: $main_color;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 30px;
+    transition: all 0.1s;
+
+    &:hover {
+      background: #03646b;
+    }
+
+    &:active {
+      background: $main_gentle_color;
+    }
+  }
+
+  &__form {
+    position: relative;
+  }
+
+  &__error {
+    background-color: #F56E6E;
+    padding: 5px 10px;
+    color: #ffffff;
+    font-weight: 400;
+    border-radius: 10px;
+    position: absolute;
+    bottom: -60px;
+    left: 70px;
+  }
+}
+}
+
+@media (max-width: $breakpoint_xxl){
+.login-form {
+  flex-basis: 765px;
+
+  &__inner {
+    padding-left: 30px;
+    padding-top: 85px;
+  }
+
+  &__logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: $main_color;
+  }
+
+  &__form-inner {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 52px;
+    font-weight: 400;
+    margin-bottom: 60px;
+  }
+
+  &__label {
+    display: block;
+    text-align: left;
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 5px;
+    transform: translateX(-20px);
+  }
+
+  &__input {
+    transform: translateX(-20px);
+    width: 100%;
+    margin-bottom: 30px;
+    border: 1px #333333 solid;
+    padding: 10px 20px;
+    font-size: 24px;
+    border-radius: 10px;
+  }
+
+  &__button {
+    margin-top: 60px;
+    padding: 10px 45px;
+    border: none;
+    background: $main_color;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 24px;
+    transition: all 0.1s;
+
+    &:hover {
+      background: #03646b;
+    }
+
+    &:active {
+      background: $main_gentle_color;
+    }
+  }
+
+  &__form {
+    position: relative;
+  }
+
+  &__error {
+    background-color: #F56E6E;
+    padding: 5px 10px;
+    color: #ffffff;
+    font-weight: 400;
+    border-radius: 10px;
+    position: absolute;
+    bottom: -60px;
+    left: 70px;
+  }
+}
+
+}
+
+@media (max-width: $breakpoint_xl) {
+    .login-form{
+  flex-basis: 670px;
+  &__form-inner{
+    margin: 0;
+    left: 18.4%;
+  }
+  &__title{
+    font-size: 46px;
+    font-weight: 400;
+    margin-bottom: 45px;
+  }
+  &__label{
+    transform: translateX(40px);
+  }
+  &__input{
+    width: 80%;
+    margin-bottom: 20px;
+    transform: translateX(10px);
+  }
+  &__button{
+    margin-top: 45px;
+    font-size: 20px;
+  }
+}
+
+}
+
+@media (max-width: $breakpoint_l) {
+  .login-form{
+  flex-basis: 510px;
+  &__inner{
+    padding-left: 30px;
+    padding-top: 55px;
+  }
+  &__title{
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 25px;
+  }
+  &__label{
+    display: block;
+    text-align: left;
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 5px;
+    transform: translateX(50px);
+  }
+  &__input{
+    transform: translateX(-10px);
+    width: 70%;
+    margin-bottom: 30px;
+    border: 1px #333333 solid;
+    padding: 10px 20px;
+    font-size: 24px;
+    border-radius: 10px;
+  }
+  &__button{
+    margin-top: 30px;
+    padding: 10px 45px;
+    border: none;
+    background: $main_color;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 24px;
+    transition: all 0.1s;
+    &:hover{
+      background: #03646b;
+    }
+    &:active{
+      background: $main_gentle_color;
+    }
+  }
+  &__form{
+    position: relative;
+  }
+  &__error{
+    background-color: #F56E6E;
+    padding: 5px 10px;
+    color: #ffffff;
+    font-weight: 400;
+    border-radius: 10px;
+    position: absolute;
+    bottom: -60px;
+    left: 70px;
+  }
+}
+}
+
+@media (max-width: $breakpoint_xm) {
+  .login-form{
+  flex-basis: 550px;
+
+  &__logo{
+    font-size: 46px;
+  }
+  &__form-inner{
+    left: 20%;
+  }
+  &__title{
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 60px;
+  }
+  &__label{
+    display: block;
+    text-align: left;
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 2px;
+    transform: translateX(30px);
+  }
+  &__input{
+    transform: translateX(0px);
+    width: 80%;
+    border: 1px #333333 solid;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+  }
+  &__button{
+    margin-top: 50px;
+    font-size: 20px;
+  }
+}
+
+}
+
+@media (max-width: $breakpoint_m) {
+  .login-form{
+  flex-basis: 408px;
+  &__inner{
+    padding-left: 30px;
+    padding-top: 85px;
+  }
+  &__form-inner{
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  &__title{
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 30px;
+  }
+  &__label{
+    font-size: 16px;
+    margin-bottom: 3px;
+    transform: translateX(80px);
+  }
+  &__input{
+    transform: translateX(0px);
+    width: 57%;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+  }
+  &__button{
+    margin-top: 20px;
+    padding: 10px 45px;
+    border: none;
+    background: $main_color;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 20px;
+    transition: all 0.1s;
+  }
+}
+
+}
+
+@media (max-width: $breakpoint_xs) {
+   .login-form{
+  flex-basis: 400px;
+  &__logo {
+    font-size: 26px;
+    transform: translateY(-20px);
+  }
+  &__form-inner{
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  &__title{
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+  &__label{
+    font-size: 14px;
+    margin-bottom: 1px;
+    transform: translateX(55px);
+  }
+  &__input{
+    transform: translateX(0px);
+    width: 60%;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  &__button{
+    margin-top: 20px;
+    padding: 10px 45px;
+    border: none;
+    background: $main_color;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 16px;
+    transition: all 0.1s;
+  }
+}
+
+}
+
+@media (max-width: $breakpoint_s) {
+  .login-form{
+  flex-basis: 440px;
+  &__logo {
+    font-size: 36px;
+  }
+  &__form-inner{
+    top: 50%;
+    left: 50%;
+  }
+  &__title{
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 40px;
+  }
+  &__label{
+    font-size: 20px;
+    margin-bottom: 3px;
+    transform: translateX(-20px);
+  }
+  &__input{
+    transform: translateX(-20px);
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+  }
+  &__button{
+    margin-top: 40px;
+  }
+}
+}
+
+

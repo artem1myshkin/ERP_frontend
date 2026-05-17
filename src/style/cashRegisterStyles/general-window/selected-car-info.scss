@@ -1,0 +1,57 @@
+@import "../../vars";
+
+
+.selected-car-info{
+  transform: translateY(45px);
+  position: relative;
+
+  &::before{
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 775px;
+    bottom: -50px;
+    background: $main_gentle_color;
+    left: 65px;
+  }
+
+  &__table{
+    display:flex;
+    justify-content: space-between;
+  }
+
+  &__thead,
+  &__tbody{
+    display:block;
+    width:100%;
+    float:left;
+  }
+
+  &__tbody{
+    transform: translateY(1px);
+  }
+
+  &__columns::after{
+    display: none;
+  }
+
+  &__column-name{
+    font-size: 20px;
+    color: $main_color;
+    padding: 22px 130px;
+    display:block;
+    width:100%;
+  }
+
+  &__value{
+    transform: translateX(180px);
+    font-size: 20px;
+    border: none;
+    padding: 22px 70px;
+    box-sizing:border-box;
+    display:block;
+    width:100%;
+    white-space:nowrap;
+  }
+
+}

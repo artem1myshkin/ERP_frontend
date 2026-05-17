@@ -1,0 +1,44 @@
+@import "../vars";
+
+.selection-service-station-layout {
+  padding-top: 130px;
+}
+
+.selection-service-station-layout__header {
+  background-color: $gentle_color;
+  margin-bottom: 60px;
+
+  &-inner {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+  }
+
+  &-logo {
+    &__inner {
+      margin-right: 60px;
+      display: flex;
+      align-items: center;
+    }
+
+    &__img {
+      margin-right: 10px;
+      cursor: pointer;
+    }
+
+    &__title {
+      transform: translateY(3px);
+    }
+
+    &__title a {
+      font-size: 40px;
+      font-weight: 600;
+      color: $main_color;
+    }
+  }
+
+  &-title {
+    font-size: 36px;
+    font-weight: 500;
+  }
+}

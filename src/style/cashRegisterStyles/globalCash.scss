@@ -1,0 +1,21 @@
+@import "../vars";
+
+.general__cash-register {
+  .content_container{
+    top: 100px;
+    z-index: 100;
+    position: relative;
+  }
+
+  .table-container{
+    display: flex;
+    gap: 100px;
+    align-items: flex-start;
+  }
+
+  .add-button_container{
+    position: sticky;
+    top: 100px;
+    z-index: 1000;
+  }
+}

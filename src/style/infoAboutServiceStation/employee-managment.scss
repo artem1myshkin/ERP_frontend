@@ -1,0 +1,227 @@
+@import "../vars";
+
+.edit-icon{
+  border: none;
+  background: $bg-color-input;
+  width: 35px;
+  height: auto;
+  &:hover {
+    background: $bg-color;
+  }
+}
+
+.employee-managment{
+  margin-bottom: 60px;
+  &__inner {
+    width: 800px;
+    display: inline-block;
+    background-color: $bg-color;
+    border-radius: 15px;
+  }
+
+  &__employees {
+    display: flex;
+    margin-bottom: 15px;
+    flex-direction: column;
+  }
+
+  &__info {
+    display: flex;
+    margin-bottom: 15px;
+  }
+
+  &__employees-content {
+    display: flex;
+    margin-top: 35px;
+    margin-bottom: 20px;
+    justify-content: center;
+    h5 {
+      color: $main_color;
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      margin-left: 30px;
+    }
+  }
+
+  &__employees-list {
+    li {
+      display: flex;
+      justify-content: space-between; // Разделяем текст и кнопки
+      align-items: center; // Выравниваем по центру вертикально
+      font-size: 26px;
+      margin-top: 10px;
+      margin-left: 30px;
+
+      .employee-info {
+        display: flex;
+        align-items: center; // Центрируем вертикально
+        flex-grow: 1; // Позволяем тексту занимать доступное пространство
+
+        .employee-img{
+          height: 100px;
+          width: 100px;
+          margin-right: 15px;
+        }
+
+        .employee-name {
+          margin-right: 5px; // Отступ между именем и позицией
+        }
+
+        .employee-position {
+          font-style: italic; // Курсив для позиции
+        }
+      }
+
+      .employee-actions {
+        display: flex;
+        margin-left: auto; // Сдвигаем кнопки вправо
+      }
+    }
+  }
+
+  &__adding{
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    &-text{
+      color: $main_color;
+      font-size: 26px;
+      margin-left: 30px;
+      margin-top: 5px;
+      &:hover{
+        border-bottom: 2px solid $main_color;
+      }
+    }
+    &-img{
+      &:hover {
+        filter: brightness(0.9);
+      }
+    }
+    &-link{
+      margin-left: 30px;
+    }
+  }
+}
+
+.create-the-car-button{
+  margin-top: 100px;
+  padding: 8px 30px;
+  border-radius: 5px;
+  background-color: #0ceeb6;
+  margin-bottom: 15px;
+  color: #ffffff;
+  border: none;
+}
+
+.add-employee-form {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  margin-left: 40px;
+  gap: 15px;
+  input {
+    background-color: $bg-color-input;
+    width: 150px;
+    height: 40px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    border-bottom: 1px solid black;
+  }
+  select{
+    background-color: $bg-color-input;
+    width: 150px;
+    height: 40px;
+    margin-top: 3px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    border-bottom: 1px solid black;
+  }
+  &-input-img{
+    background-color: $bg-color-input;
+    margin-left: 15px;
+    padding: 0;
+    width: 230px;
+    height: 40px;
+    font-size: 14px;
+    margin-top: 2px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+  }
+
+  button {
+    background-color: #2AA8EF;
+    border-radius: 10px;
+    margin-left: 30px;
+    width: 150px;
+    height: 45px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    &:hover {
+      background-color: blue;
+    }
+  }
+}
+
+.edit-employee-form {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  input {
+    background-color: $bg-color-input;
+    width: 150px;
+    height: 40px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    border-bottom: 1px solid black;
+  }
+  select{
+    background-color: $bg-color-input;
+    width: 150px;
+    height: 40px;
+    margin-top: 3px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    border-bottom: 1px solid black;
+  }
+  &-input-img{
+    background-color: $bg-color-input;
+    margin-left: 15px;
+    padding: 0;
+    width: 230px;
+    height: 40px;
+    font-size: 14px;
+    margin-top: 2px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+  }
+
+  button {
+    background-color: #2AA8EF;
+    border-radius: 10px;
+    width: 150px;
+    height: 45px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    &:hover {
+      background-color: blue;
+    }
+  }
+}

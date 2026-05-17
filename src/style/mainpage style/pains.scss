@@ -1,0 +1,54 @@
+@import "../vars";
+
+.main-page__pains {
+  margin-bottom: 310px;
+
+  &-title {
+    margin-bottom: 80px
+  }
+
+  &-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 100px;
+    grid-row-gap: 70px;
+  }
+
+  &-card {
+
+    &__title {
+      font-size: 48px;
+      margin-bottom: 25px;
+    }
+
+    &__text {
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 30px;
+    }
+  }
+}
+
+.main-page__pains-card:nth-child(4) {
+  transform: translateY(-30px);
+}
+
+.main-page__pains-card:nth-child(6) {
+  transform: translateY(-32px);
+}
+
+@media (hover: hover) {
+  .main-page__pains-card {
+    transition: all 0.3s linear;
+
+    &:hover {
+      .main-page__pains-card__title {
+        color: #2AEFC8;
+      }
+
+      .main-page__pains-card__text {
+        color: #464BD8;
+      }
+    }
+  }
+}

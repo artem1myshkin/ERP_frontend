@@ -1,0 +1,33 @@
+export interface ListType {
+        id: number | null;
+        version: number | null;
+        user_login: string | null;
+        name: string | null;
+        contacts: string | null;
+        priem: string | null;
+        in_plan: string | null;
+        in_fact: string | null;
+        out_plan: string | null;
+        out_fact: string | null;
+        price: number | null;
+        prepayment: number | null;
+        info: string | null;
+        detail: boolean | null;
+        details : number | null;
+        status: string | null;
+        pay_type: string | null;
+        costs: number | null;
+        materials: number | null;
+        paint: number | null;
+        employeeSalary: number | null;
+        full_name: string | null;
+        full_in: string | null;
+        full_out: string | null;
+        client_name: string | null;
+        prepayment_paytipe: string | null;
+        is_deleted: number | null;
+        dbr : number | null;
+        employeePay : number | null;
+        profit: number | null;
+        detailStatus: number | null;
+}

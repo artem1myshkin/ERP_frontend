@@ -1,0 +1,15 @@
+.info-about-service-station{
+  &__row-container{
+    margin-top: 130px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+  }
+  &__column-container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+}

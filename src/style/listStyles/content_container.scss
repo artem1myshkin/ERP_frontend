@@ -1,0 +1,42 @@
+@import "../vars";
+
+.content_container{
+  top: 90px;
+  z-index: 1000;
+  position: relative;
+}
+
+.add-button_container{
+  position: sticky;
+  top: 90px;
+  z-index: 1000;
+}
+
+.general-table_container {
+  will-change: max-height, opacity;
+  position: sticky;
+  z-index: 1000;
+  top: 185px;
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+
+  &.shown {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  &.hidden {
+    transform: translateY(-20px);
+    max-height: 0;
+    opacity: 0;
+  }
+}
+
+.main-table_container{
+ transform: translateY(155px);
+}
+
+.skeleton-table-container{
+  display: flex;
+  gap: 100px;
+  align-items: flex-start;
+}

@@ -1,0 +1,388 @@
+@import "../vars";
+
+@media (max-width: $breakpoint_xxxl) {
+  .login-content {
+  flex-basis: 1500px;
+  background-color: $bg-color;
+  height: 100vh;
+  text-align: center;
+
+
+  &__inner {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    right: -1%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+  }
+
+  &__text {
+    position: relative;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+    }
+
+    &::before {
+      width: 140px;
+      height: 160px;
+      background: url("../../img/icons/LoginIcons/Group 7.svg");
+      bottom: -150px;
+      left: -100px;
+    }
+
+    &::after {
+      width: 175px;
+      height: 111px;
+      background: url("../../img/icons/LoginIcons/Group 6.svg");
+      top: -360px;
+      right: -340px;
+    }
+
+
+  }
+
+  &__title {
+    font-size: 126px;
+    color: $main_color;
+    margin-bottom: 100px;
+  }
+
+  &__subtitle {
+    font-size: 50px;
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 75px;
+  }
+
+  &__subtext {
+    transform: translateY(150%);
+    font-size: 50px;
+    line-height: 75px;
+
+    span {
+      color: $main_color;
+    }
+  }
+}
+}
+
+@media (max-width: $breakpoint_xxl) {
+  .login-content {
+  flex-basis: 1155px;
+  background-color: $bg-color;
+  height: 100vh;
+  text-align: center;
+
+
+  &__inner {
+    padding: 90px;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    right: -7%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+  }
+
+  &__text {
+    position: relative;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+    }
+
+    &::before {
+      width: 140px;
+      height: 160px;
+      background: url("../../img/icons/LoginIcons/Group 7.svg");
+      bottom: -250px;
+      left: -200px;
+    }
+
+    &::after {
+      width: 175px;
+      height: 111px;
+      background: url("../../img/icons/LoginIcons/Group 6.svg");
+      top: -392px;
+      right: -311px;
+    }
+
+
+  }
+
+  &__title {
+    font-size: 96px;
+    color: $main_color;
+    margin-bottom: 55px;
+  }
+
+  &__subtitle {
+    font-size: 36px;
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 50px;
+  }
+
+  &__subtext {
+    transform: translateY(250%);
+    font-size: 36px;
+    line-height: 55px;
+
+    span {
+      color: $main_color;
+    }
+  }
+}
+}
+
+@media (max-width: $breakpoint_xl){
+  .login-content {
+  flex-basis: 1110px;
+    left: 5%;
+
+  &__inner {
+    padding: 60px;
+  }
+
+  &__text {
+    position: relative;
+
+    &::before {
+      width: 140px;
+      height: 160px;
+      background: url("../../img/icons/LoginIcons/Group 7.svg");
+      bottom: -150px;
+      left: -150px;
+    }
+
+    &::after {
+      width: 175px;
+      height: 111px;
+      background: url("../../img/icons/LoginIcons/Group 6.svg");
+      top: -380px;
+      right: -267px;
+    }
+  }
+
+  &__subtext {
+    transform: translateY(200%);
+  }
+}
+
+
+}
+
+@media (max-width: $breakpoint_l) {
+  .login-content {
+  flex-basis: 770px;
+  &__inner {
+    padding: 25px;
+  }
+
+  &__text {
+    position: relative;
+
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+    }
+
+    &::before {
+      display: none;
+    }
+
+    &::after {
+      display: none;
+    }
+  }
+
+  &__title {
+    font-size: 70px;
+    color: $main_color;
+    margin-bottom: 55px;
+  }
+
+  &__subtitle {
+    font-size: 26px;
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 35px;
+  }
+
+  &__subtext {
+    transform: translateY(200%);
+    font-size: 26px;
+    line-height: 35px;
+
+    span {
+      color: $main_color;
+    }
+  }
+}
+
+
+
+}
+
+@media (max-width: $breakpoint_xm) {
+  .login-content {
+  flex-basis: 816px;
+
+  &__inner {
+    padding: 15px;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    right: -5%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+  }
+
+  &__text {
+    position: relative;
+
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+    }
+
+    &::before {
+      width: 140px;
+      height: 160px;
+      background: url("../../img/icons/LoginIcons/Group 7.svg");
+      bottom: -150px;
+      left: -100px;
+    }
+
+    &::after {
+      width: 175px;
+      height: 111px;
+      background: url("../../img/icons/LoginIcons/Group 6.svg");
+      top: -375px;
+      right: -183px;
+    }
+  }
+
+  &__title {
+    font-size: 80px;
+    color: $main_color;
+    margin-bottom: 75px;
+  }
+
+  &__subtitle {
+    font-size: 30px;
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 45px;
+  }
+
+  &__subtext {
+    transform: translateY(200%);
+    font-size: 30px;
+    line-height: 45px;
+
+  }
+}
+
+
+}
+
+@media (max-width: $breakpoint_m) {
+  .login-content {
+  flex-basis: 616px;
+
+  &__inner {
+    padding: 45px;
+  }
+
+  &__text {
+    &::before {
+      width: 140px;
+      height: 160px;
+      background: url("../../img/icons/LoginIcons/Group 7.svg");
+      bottom: -150px;
+      left: -100px;
+    }
+
+    &::after {
+      width: 175px;
+      height: 111px;
+      background: url("../../img/icons/LoginIcons/Group 6.svg");
+      top: -300px;
+      right: -165px;
+    }
+  }
+
+  &__title {
+    font-size: 50px;
+    color: $main_color;
+    margin-bottom: 35px;
+  }
+
+  &__subtitle {
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 25px;
+  }
+
+  &__subtext {
+    font-size: 20px;
+    line-height: 25px;
+  }
+}
+
+
+}
+
+@media (max-width: $breakpoint_xs) {
+  .login-content {
+  flex-basis: 420px;
+
+  &__inner {
+    padding: 20px;
+    right: -17%;
+  }
+
+  &__text {
+    &::before {
+      display: none;
+    }
+
+    &::after {
+      display: none;
+    }
+  }
+
+  &__title {
+    font-size: 50px;
+    color: $main_color;
+    margin-bottom: 35px;
+  }
+
+  &__subtitle {
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 25px;
+  }
+
+  &__subtext {
+    font-size: 20px;
+    line-height: 25px;
+  }
+}
+
+
+
+}
+
+@media (max-width: $breakpoint_s) {
+  .login-content {
+  display: none;
+}
+}

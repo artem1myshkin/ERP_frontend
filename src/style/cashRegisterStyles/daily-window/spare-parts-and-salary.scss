@@ -1,0 +1,30 @@
+@import "../../vars";
+
+
+.spareParts {
+  transform: translateX(-160px);
+  &__value {
+    text-align: center;
+    padding: 0 40px 10px;
+    max-width: 150px;
+    border: 2px solid $main_gentle_color;
+  }
+}
+
+.spareParts__columns::after{
+  display: none;
+}
+
+.salary {
+  transform: translateX(-300px);
+  &__value {
+    text-align: center;
+    padding: 0 40px 10px;
+    max-width: 150px;
+    border: 2px solid $main_gentle_color;
+  }
+}
+
+.salary__columns::after{
+  display: none;
+}
